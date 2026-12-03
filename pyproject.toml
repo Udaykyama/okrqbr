@@ -1,0 +1,24 @@
+[project]
+name = "okrqbr"
+version = "0.1.0"
+description = "OKR tracking with explainable status rules, QBR readouts and newsletter drafts, with an optional fact-checked AI summary."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+ai = ["anthropic"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+okrqbr = "okrqbr.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["okrqbr"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

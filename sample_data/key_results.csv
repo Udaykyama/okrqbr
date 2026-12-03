@@ -1,0 +1,9 @@
+kr_id,objective_id,description,kind,baseline,target,owner
+KR1,O1,Median title setup time (days),decrease,10,6,Maya Chen
+KR2,O1,Self-serve setup share,increase,20,60,Leo Park
+KR3,O2,Teams using the AI drafting assistant,increase,2,12,Priya Nair
+KR4,O2,Publish AI usage guidelines,milestone,0,1,Sam Ortiz
+KR5,O3,On-time partner deliveries,increase,88,97,Ava Rossi
+KR6,O3,Redelivery requests per month,decrease,40,20,Noah Kim
+KR7,O4,Days to close the month,decrease,9,5,Grace Liu
+KR8,O4,Migrate reconciliation to the new ledger,milestone,0,1,Omar Haddad

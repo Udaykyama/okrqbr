@@ -1,0 +1,10 @@
+key,kr_id,title,status,owner,due_date,updated
+CBP-101,KR1,Intake form v2,done,Maya Chen,2026-11-11,2026-11-13
+CBP-102,KR1,Auto-populate rights metadata,in_progress,Maya Chen,2026-12-15,2026-11-28
+CBP-110,KR2,Self-serve templates,in_progress,Leo Park,2026-11-26,2026-11-27
+CBP-120,KR3,AI assistant onboarding kit,done,Priya Nair,2026-11-21,2026-11-22
+CBP-121,KR3,Office hours for adopting teams,in_progress,Priya Nair,2026-12-21,2026-11-29
+CBP-130,KR5,Second encoding vendor RFP,blocked,Ava Rossi,2026-12-11,2026-11-25
+CBP-140,KR6,Redelivery root-cause dashboard,in_progress,Noah Kim,2026-11-19,2026-11-01
+CBP-150,KR8,Ledger data mapping,blocked,Omar Haddad,2026-12-06,2026-11-30
+CBP-160,,Refresh team wiki,in_progress,Leo Park,2026-12-31,2026-11-06

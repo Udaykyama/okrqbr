@@ -1,0 +1,16 @@
+kr_id,date,value,confidence,note
+KR1,2026-10-22,9.2,7,
+KR1,2026-11-26,7.4,8,New intake form shipped.
+KR2,2026-10-29,27,6,
+KR2,2026-11-27,38,5,Legal review of templates is slower than planned.
+KR3,2026-11-01,4,7,
+KR3,2026-11-28,10,8,Two more teams onboarding next week.
+KR4,2026-11-06,0,6,
+KR4,2026-11-25,1,9,Published and announced at the all-hands.
+KR5,2026-10-27,90,6,
+KR5,2026-11-24,91,3,Encoding vendor capacity cut in November; need budget for a second vendor.
+KR6,2026-11-03,36,6,Root-cause review in progress.
+KR7,2026-10-31,8,7,
+KR7,2026-11-29,6.5,7,Automated accruals live.
+KR8,2026-11-11,0,5,
+KR8,2026-11-30,0,4,Data mapping blocked on finance systems team.
